@@ -1,0 +1,11 @@
+import React from "react";
+import {createRoot} from "react-dom/client";
+import {HashRouter,Routes,Route,Navigate} from "react-router-dom";
+import Layout from "./components/Layout";
+import Dashboard from "./pages/Dashboard";
+import Yield from "./pages/Yield";
+import Recommendation from "./pages/Recommendation";
+import Analytics from "./pages/Analytics";
+import About from "./pages/About";
+import "./styles.css";
+createRoot(document.getElementById("root")).render(<React.StrictMode><HashRouter><Routes><Route element={<Layout/>}><Route index element={<Dashboard/>}/><Route path="yield" element={<Yield/>}/><Route path="recommendation" element={<Recommendation/>}/><Route path="analytics" element={<Analytics/>}/><Route path="about" element={<About/>}/><Route path="*" element={<Navigate to="/" replace/>}/></Route></Routes></HashRouter></React.StrictMode>);

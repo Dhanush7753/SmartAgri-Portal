@@ -1,0 +1,15 @@
+numpy>=1.26.4,<2.2
+pandas>=2.2,<3
+scikit-learn>=1.6,<2
+tensorflow>=2.19,<2.20
+matplotlib
+seaborn
+joblib
+jupyterlab
+ipykernel
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pytest
+httpx

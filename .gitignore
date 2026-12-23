@@ -1,0 +1,58 @@
+# Python, virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Frontend dependencies and build products
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Data, model artifacts and row-level/generated reports
+/data/raw/*
+/data/processed/*
+/backend/models/*
+/reports/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/backend/models/.gitkeep
+!/reports/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+*.keras
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+
+# Local editor settings, archives and OS files
+.vscode/
+.idea/
+*.log
+*.zip
+*.7z
+*.tar.gz
+.DS_Store
+Thumbs.db
